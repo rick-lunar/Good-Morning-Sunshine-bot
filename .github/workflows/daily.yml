@@ -1,0 +1,45 @@
+name: Good Morning Sunshine Bot
+
+on:
+  schedule:
+    # Roda a cada 2 horas (00:00, 02:00, 04:00, ..., 22:00 UTC)
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  good-morning:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clonar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Executar script matinal
+        run: python bot.py
+
+      - name: Gerar commits aleatórios e enviar
+        run: |
+          git config user.name "rick-lunar"
+          git config user.email "rickkun5@gmail.com"
+
+          git add README.md
+          git commit -m "☀️ Good Morning Sunshine!"
+
+          # Sorteia um número aleatório entre 10 e 20
+          QTD=$((10 + RANDOM % 11))
+          echo "Gerando $QTD commits nesta rodada..."
+
+          for ((i=1; i<=QTD; i++)); do
+            echo "Sunshine tick $i/$(date -u)" > .sunshine_tick
+            git add .sunshine_tick
+            git commit -m "sunshine: tick $i"
+          done
+
+          git push
