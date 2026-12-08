@@ -29,10 +29,9 @@ jobs:
           git config user.name "$GIT_NAME"
           git config user.email "$GIT_EMAIL"
 
-          git add README.md
+          git add README.md atividade.svg
           git commit -m "☀️ Good Morning Sunshine!"
 
-          # Sorteia um número aleatório entre 10 e 20
           QTD=$((10 + RANDOM % 11))
           echo "Gerando $QTD commits nesta rodada..."
 
