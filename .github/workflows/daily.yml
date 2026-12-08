@@ -29,7 +29,7 @@ jobs:
           git config user.name "$GIT_NAME"
           git config user.email "$GIT_EMAIL"
 
-          git add README.md atividade.svg
+          git add README.md 
           git commit -m "☀️ Good Morning Sunshine!"
 
           QTD=$((10 + RANDOM % 11))
