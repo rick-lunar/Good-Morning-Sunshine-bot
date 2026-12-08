@@ -213,7 +213,7 @@ tabela_atividade = (
 
 linhas_atualizadas = ([nova_linha] + linhas_existentes)[:10]
 
-url_base = "https://shields.io"
+url_base = "https://img.shields.io/badge/"
 badge_status = f"![Status]({url_base}Status-Online-brightgreen?style=flat-square)"
 badge_checkins = f"![Check-ins]({url_base}Check--ins-{total_execucoes}-orange?style=flat-square)"
 badge_freq = f"![Frequency]({url_base}Frequency-1h-blue?style=flat-square)"
