@@ -5,35 +5,46 @@ fuso_brasilia = timezone(timedelta(hours=-3))
 agora = datetime.now(fuso_brasilia)
 data_formatada = agora.strftime("%d/%m/%Y às %H:%M:%S")
 
-emojis = ["☀️", "🌞", "✨", "🚀", "🌻", "⚡", "🔥", "💻", "☕", "🌟"]
+emojis = [
+    "☀️", "🌞", "✨", "🚀", "🌻", "⚡", "🔥", "💻", "☕", "🌟",
+    "🌅", "💡", "🛠️", "🎯", "🔋", "🌈", "🦾", "📡", "🍀", "🎉"
+]
 
-saudacoes = [
-    "Good morning, sunshine!",
+saudacoes_pt = [
     "Bom dia!",
     "Olá, mundo!",
     "Mais um ciclo começando!",
     "Bora pra cima!",
-    "Good morning, dev!",
     "Acordando os servidores!",
-    "Novo dia no ar!",
-    "Salve!",
-    "Check-in realizado!"
+    "Novo ciclo no ar!",
+    "Salve, dev!",
+    "Check-in realizado!",
+    "Sistemas online!",
+    "Hora de codar!",
+    "Mais uma rodada ativa!",
+    "Passando para atualizar!",
+    "Bot na área!",
+    "Energia renovada!"
 ]
 
-incentivos = [
+incentivos_pt = [
     "Que o café esteja forte",
     "Foco total nos objetivos",
     "Consistência é o segredo",
     "Pequenos passos geram grandes resultados",
-    "Mais um dia evoluindo no código",
-    "Energia lá em cima hoje",
+    "Mais um momento evoluindo no código",
+    "Energia lá em cima",
     "Mantendo o ritmo constante",
     "Produtividade no máximo",
     "Ideias novas saindo do papel",
-    "Seguindo firme na jornada"
+    "Seguindo firme na jornada",
+    "A disciplina constrói o futuro",
+    "Cada linha escrita conta",
+    "O progresso não para",
+    "Mente afiada e código limpo"
 ]
 
-complementos = [
+complementos_pt = [
     "e o código rode sem nenhum bug.",
     "para construir projetos incríveis.",
     "um commit de cada vez.",
@@ -41,12 +52,71 @@ complementos = [
     "transformando café em linhas de código.",
     "superando cada desafio técnico.",
     "mantendo a streak sempre ativa.",
-    "aprendendo algo novo hoje.",
+    "aprendendo algo novo.",
     "com foco e determinação.",
-    "deixando tudo funcionando perfeitamente."
+    "deixando tudo funcionando perfeitamente.",
+    "sem medo de refatorar.",
+    "fazendo acontecer no GitHub.",
+    "impulsionando novos projetos.",
+    "com alta performance."
 ]
 
-frase = f"{random.choice(emojis)} {random.choice(saudacoes)} {random.choice(incentivos)} {random.choice(complementos)}"
+saudacoes_en = [
+    "Good morning, sunshine!",
+    "Hello, world!",
+    "New cycle starting!",
+    "Let's crush it!",
+    "Good morning, dev!",
+    "Waking up the servers!",
+    "Systems are live!",
+    "Check-in complete!",
+    "Rise and grind!",
+    "Time to ship code!",
+    "Another hour, another commit!",
+    "Bot reporting for duty!",
+    "Fresh pulse online!",
+    "Ready to build!"
+]
+
+incentivos_en = [
+    "May your coffee be strong",
+    "Full focus on the goals",
+    "Consistency is the key",
+    "Small steps lead to big results",
+    "Leveling up the codebase",
+    "High energy today",
+    "Keeping the momentum going",
+    "Maximum productivity mode",
+    "Turning fresh ideas into reality",
+    "Staying steady on the journey",
+    "Discipline builds greatness",
+    "Every single commit matters",
+    "Progress never sleeps",
+    "Sharp mind and clean code"
+]
+
+complementos_en = [
+    "and your code run with zero bugs.",
+    "to build amazing projects.",
+    "one commit at a time.",
+    "with plenty of creativity and coffee.",
+    "turning caffeine into clean code.",
+    "overcoming every technical challenge.",
+    "keeping the GitHub streak alive.",
+    "learning something new every day.",
+    "with focus and determination.",
+    "keeping everything running smoothly.",
+    "ready to deploy anytime.",
+    "making things happen.",
+    "pushing boundaries in tech.",
+    "at peak performance."
+]
+
+if random.choice([True, False]):
+    frase = f"{random.choice(emojis)} {random.choice(saudacoes_pt)} {random.choice(incentivos_pt)} {random.choice(complementos_pt)}"
+else:
+    frase = f"{random.choice(emojis)} {random.choice(saudacoes_en)} {random.choice(incentivos_en)} {random.choice(complementos_en)}"
+
 nova_linha = f"- **{data_formatada}** — {frase}\n"
 
 try:
