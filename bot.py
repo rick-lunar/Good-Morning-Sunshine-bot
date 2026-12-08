@@ -155,10 +155,10 @@ try:
         linhas_existentes = [l + "\n" for l in conteudo.splitlines() if l.startswith("- **")]
 
         padroes_turno = {
-            "madrugada": r"Madrugada.*?\|\s*(\d+)\s*\|",
-            "manha": r"Manhã.*?\|\s*(\d+)\s*\|",
-            "tarde": r"Tarde.*?\|\s*(\d+)\s*\|",
-            "noite": r"Noite.*?\|\s*(\d+)\s*\|"
+            "madrugada": r"Midnight.*?\|\s*(\d+)\s*\|",
+            "manha": r"Morning.*?\|\s*(\d+)\s*\|",
+            "tarde": r"Afternoon.*?\|\s*(\d+)\s*\|",
+            "noite": r"Night.*?\|\s*(\d+)\s*\|"
         }
 
         encontrou_tabela = False
@@ -202,13 +202,13 @@ def gerar_barra(qtd, total, tamanho=15):
     return f"`{'█' * cheios}{'░' * vazios}` {pct}%"
 
 tabela_atividade = (
-    "### 📊 Atividade por Turno\n\n"
-    "| Turno | Horário | Execuções | Distribuição |\n"
+    "### 📊 Activity by Shift\n\n"
+    "| Shift | Time | Executions | Distribution |\n"
     "| :--- | :---: | :---: | :--- |\n"
-    f"| 🌙 Madrugada | 00h – 05h | {contadores['madrugada']} | {gerar_barra(contadores['madrugada'], base_percentual)} |\n"
-    f"| ☀️ Manhã | 06h – 11h | {contadores['manha']} | {gerar_barra(contadores['manha'], base_percentual)} |\n"
-    f"| 🌤️ Tarde | 12h – 17h | {contadores['tarde']} | {gerar_barra(contadores['tarde'], base_percentual)} |\n"
-    f"| 🌆 Noite | 18h – 23h | {contadores['noite']} | {gerar_barra(contadores['noite'], base_percentual)} |\n\n"
+    f"| 🌙 Midnight | 00h – 05h | {contadores['madrugada']} | {gerar_barra(contadores['madrugada'], base_percentual)} |\n"
+    f"| ☀️ Morning | 06h – 11h | {contadores['manha']} | {gerar_barra(contadores['manha'], base_percentual)} |\n"
+    f"| 🌤️ Afternoon | 12h – 17h | {contadores['tarde']} | {gerar_barra(contadores['tarde'], base_percentual)} |\n"
+    f"| 🌆 Night | 18h – 23h | {contadores['noite']} | {gerar_barra(contadores['noite'], base_percentual)} |\n\n"
 )
 
 linhas_atualizadas = ([nova_linha] + linhas_existentes)[:10]
@@ -216,15 +216,15 @@ linhas_atualizadas = ([nova_linha] + linhas_existentes)[:10]
 url_base = "https://shields.io"
 badge_status = f"![Status]({url_base}Status-Online-brightgreen?style=flat-square)"
 badge_checkins = f"![Check-ins]({url_base}Check--ins-{total_execucoes}-orange?style=flat-square)"
-badge_freq = f"![Frequência]({url_base}Frequência-1h-blue?style=flat-square)"
+badge_freq = f"![Frequency]({url_base}Frequency-1h-blue?style=flat-square)"
 
 cabecalho = (
     "# ☀️ Good Morning Sunshine Bot\n\n"
     f"{badge_status} {badge_checkins} {badge_freq}\n\n"
-    f"Total de check-ins: **{total_execucoes}** | Última atualização: **{data_formatada}**\n\n"
+    f"Total of check-ins: **{total_execucoes}** | Last update: **{data_formatada}**\n\n"
     f"> {destaque_rodada}\n\n"
     f"{tabela_atividade}"
-    "### 🕒 Últimas 10 execuções:\n\n"
+    "### 🕒 Last 10 Executions:\n\n"
 )
 
 with open("README.md", "w", encoding="utf-8") as arquivo:
