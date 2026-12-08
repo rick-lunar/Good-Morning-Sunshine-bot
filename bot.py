@@ -213,11 +213,14 @@ tabela_atividade = (
 
 linhas_atualizadas = ([nova_linha] + linhas_existentes)[:10]
 
+url_base = "https://shields.io"
+badge_status = f"![Status]({url_base}Status-Online-brightgreen?style=flat-square)"
+badge_checkins = f"![Check-ins]({url_base}Check--ins-{total_execucoes}-orange?style=flat-square)"
+badge_freq = f"![Frequência]({url_base}Frequência-1h-blue?style=flat-square)"
+
 cabecalho = (
     "# ☀️ Good Morning Sunshine Bot\n\n"
-    f"![Status](https://shields.io) "
-    f"![Check-ins](https://shields.io{total_execucoes}-orange?style=flat-square) "
-    f"![Frequência](https://shields.io)\n\n"
+    f"{badge_status} {badge_checkins} {badge_freq}\n\n"
     f"Total de check-ins: **{total_execucoes}** | Última atualização: **{data_formatada}**\n\n"
     f"> {destaque_rodada}\n\n"
     f"{tabela_atividade}"
