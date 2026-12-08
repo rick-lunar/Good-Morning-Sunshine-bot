@@ -1,30 +1,23 @@
-# <div align="center">☾ Lunar Universe</div>
+# ☀️ Good Morning Sunshine Bot
 
-<div align="center">
-  <i>Um pequeno registro da jornada, um commit de cada vez.</i>
-</div>
+![Status](https://shields.io) ![Check-ins](https://shields.io6-orange?style=flat-square) ![Frequência](https://shields.io)
 
-<!-- STATS:4,0,0,1 -->
-<div align="center">
-  ![Status](https://img.shields.io/badge/STATUS-ONLINE-7c3aed?style=for-the-badge&labelColor=141427) ![Check-ins](https://img.shields.io/badge/CHECK--INS-5-a855f7?style=for-the-badge&labelColor=141427) ![Período](https://img.shields.io/badge/PER%C3%8DODO-MADRUGADA-6500bb?style=for-the-badge&labelColor=141427)
-</div>
+Total de check-ins: **6** | Última atualização: **08/12/2026 às 02:54:00**
 
-<div align="center">
-  **5** registros • Atualizado em **08/12/2026 às 02:50:46**
-</div>
+> 💡 **Dica Git:** Use `git log --oneline --graph --all` para ver a árvore de branches direto no terminal.
 
-![Lunar Activity](./atividade.svg)
+### 📊 Atividade por Turno
 
-## ✦ Mensagem do momento
+| Turno | Horário | Execuções | Distribuição |
+| :--- | :---: | :---: | :--- |
+| 🌙 Madrugada | 00h – 05h | 5 | `████████████░░░` 83% |
+| ☀️ Manhã | 06h – 11h | 0 | `░░░░░░░░░░░░░░░` 0% |
+| 🌤️ Tarde | 12h – 17h | 0 | `░░░░░░░░░░░░░░░` 0% |
+| 🌆 Noite | 18h – 23h | 1 | `██░░░░░░░░░░░░░` 17% |
 
-> 💬 *"First, solve the problem. Then, write the code."* — John Johnson
+### 🕒 Últimas 10 execuções:
 
-## ☾ Últimos registros
-
-<div align="center">
-
-</div>
-
+- **08/12/2026 às 02:54:00** — 🌌 Madrugada produtiva! Cada linha escrita conta impulsionando novos projetos.
 - **08/12/2026 às 02:50:46** — 🌌 Midnight pulse online! Progress never sleeps turning caffeine into clean code.
 - **07/12/2026 às 05:25:48** — 🌻 Good morning! Novo dia, novas ideias.
 - **07/12/2026 às 05:27:23** — 🌟 Good morning, dev! Pequenos passos geram grandes resultados para construir projetos incríveis.
