@@ -1,6 +1,8 @@
 name: Good Morning Sunshine Bot
 
 on:
+  schedule:
+    - cron: '0 * * * *' 
   workflow_dispatch:
 
 permissions:
@@ -30,7 +32,7 @@ jobs:
           git config user.email "$GIT_EMAIL"
 
           git add README.md 
-          git commit -m "☀️ Good Morning Sunshine!"
+          git diff --cached --quiet || git commit -m "☀️ Good Morning Sunshine!"
 
           QTD=$((10 + RANDOM % 11))
           echo "Gerando $QTD commits nesta rodada..."
